@@ -1,11 +1,32 @@
+
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
 
-# Virtual environment
+# Virtual environments
 venv/
 .venv/
+backend/.venv/
 env/
+
+# Environment variables - NEVER UPLOAD
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Node.js / React / Vite
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+coverage/
+*.tsbuildinfo
 
 # VS Code
 .vscode/
@@ -13,22 +34,28 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Database
+# Databases
 *.db
+*.sqlite
+*.sqlite3
 
 # Logs
 *.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
 
-# Hugging Face / Transformers
+# Model artifacts & weights
 bert_classifier/checkpoint-*/
 checkpoints/
 models/
-
+backend/model_artifacts/
 *.pt
 *.pth
 *.bin
 *.ckpt
 *.safetensors
+*.joblib
 
 # Cache
 .cache/

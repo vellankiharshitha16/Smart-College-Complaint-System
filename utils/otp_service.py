@@ -1,34 +1,15 @@
-import random
-import smtplib
-from email.mime.text import MIMEText
+"""Legacy prototype placeholder.
 
-EMAIL = "jignashgeda@gmail.com"
-PASSWORD = "scltaopsokqjkmja"
-
-
-def generate_otp():
-
-    return str(random.randint(100000, 999999))
-
-
-def send_otp(user_email, otp):
-
-    message = f"""
-Your Complaint System Verification Code
-
-OTP: {otp}
-
-Enter this code in the application to verify your email.
+Hardcoded SMTP credentials were removed for security.
+OTP email sending is disabled in favor of JWT authentication in backend/.
 """
 
-    msg = MIMEText(message)
+import secrets
 
-    msg["Subject"] = "Complaint System Email Verification"
-    msg["From"] = "Complaintees Verification <jignashgeda@gmail.com>"
-    msg["To"] = user_email
 
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+def generate_otp() -> str:
+    return f"{secrets.randbelow(1000000):06d}"
 
-        server.login(EMAIL, PASSWORD)
 
-        server.send_message(msg)
+def send_otp(*args, **kwargs) -> bool:
+    return False

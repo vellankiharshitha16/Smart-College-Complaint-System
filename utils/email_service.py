@@ -1,51 +1,13 @@
-import smtplib
-from email.mime.text import MIMEText
+"""Legacy prototype placeholder.
 
-EMAIL = "jignashgeda@gmail.com"
-PASSWORD = "scltaopsokqjkmja"
-
-
-def send_email(to_email, subject, summary, category, priority, complaint, user_email):
-
-    message = f"""
-Complaint Management System Notification
-
-A new complaint has been submitted.
-
----------------------------------------
-
-Complaint Summary:
-{summary}
-
-Category:
-{category}
-
-Priority:
-{priority}
-
----------------------------------------
-
-Full Complaint:
-{complaint}
-
----------------------------------------
-
-Submitted By:
-{user_email}
-
-Please investigate and resolve the issue as soon as possible.
-
-Complaint Management System
+Hardcoded SMTP credentials were removed for security.
+Email notifications are disabled until a secure, configurable email service is enabled.
 """
 
-    msg = MIMEText(message)
+import os
 
-    msg["Subject"] = subject
-    msg["From"] = "Complaintees Complaint System <jignashgeda@gmail.com>"
-    msg["To"] = to_email
 
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
-
-        server.login(EMAIL, PASSWORD)
-
-        server.send_message(msg)
+def send_email(*args, **kwargs):
+    if os.getenv("ENABLE_EMAIL_NOTIFICATIONS", "false").lower() != "true":
+        return False
+    raise NotImplementedError("Secure email notifications are not enabled in this backend version.")

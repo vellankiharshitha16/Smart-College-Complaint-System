@@ -1,15 +1,16 @@
-authority_emails = {
+"""Legacy prototype placeholder with non-personal placeholder routing addresses."""
 
-    "IT Support": "jignashgeda@gmail.com",
-    "Hostel Warden": "jignashgeda@gmail.com",
-    "Mess Manager": "jignashgeda@gmail.com",
-    "Maintenance Staff": "jignashgeda@gmail.com",
-    "Electrical Staff": "jignashgeda@gmail.com",
-    "Course Instructor": "jignashgeda@gmail.com",
-    "Lab Assistant": "jignashgeda@gmail.com",
-    "Librarian": "jignashgeda@gmail.com",
-    "Transport Manager": "jignashgeda@gmail.com",
-    "Facility Staff": "jignashgeda@gmail.com",
-    "Admin Office": "jignashgeda@gmail.com",
-    "Security Staff": "jignashgeda@gmail.com"
+authority_emails = {
+    "IT Support": "it-support@example.edu",
+    "Hostel Warden": "hostel@example.edu",
+    "Mess Manager": "mess@example.edu",
+    "Maintenance Staff": "infrastructure@example.edu",
+    "Electrical Staff": "electrical@example.edu",
+    "Course Instructor": "academics@example.edu",
+    "Lab Assistant": "laboratory@example.edu",
+    "Librarian": "library@example.edu",
+    "Transport Manager": "transport@example.edu",
+    "Facility Staff": "facilities@example.edu",
+    "Admin Office": "administration@example.edu",
+    "Security Staff": "security@example.edu",
 }
